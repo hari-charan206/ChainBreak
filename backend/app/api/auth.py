@@ -2,7 +2,7 @@
 minimal per Section 4.1. No OAuth, roles, email verification, or password
 reset in v1.
 """
-#Auth is initiated independently
+
 from __future__ import annotations
 
 from fastapi import APIRouter, HTTPException
