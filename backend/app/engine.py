@@ -20,7 +20,7 @@ from app.models import nodes as nodes_model
 from app.models import sensor_bindings as bindings_model
 from app.db import get_conn
 
-#binding is inverted into outbound in service
+
 def _last_updated_by_binding(environment_id: int) -> dict[int, str]:
     rows = get_conn().execute(
         """
