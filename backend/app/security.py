@@ -13,6 +13,7 @@ import uuid
 import bcrypt
 import jwt
 
+#JWT_SECRET="hidden"
 # Demo-scale gate, not production auth (Section 4.1): a static local secret
 # is acceptable for v1. Change per-install if this ever leaves localhost.
 JWT_SECRET = "chainbreak-local-demo-secret"
