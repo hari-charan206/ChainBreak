@@ -20,7 +20,6 @@ is a live system, not a scripted replay, so states are re-derived from
 the trailing window on every evaluation instead of latched.
 """
 
-#Overriding protocol
 from __future__ import annotations
 
 import threading
