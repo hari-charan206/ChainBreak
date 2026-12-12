@@ -23,7 +23,7 @@ from app.db import init_db
 from app.ingestion import mqtt_subscriber
 
 logging.basicConfig(level=logging.INFO)
-
+#import heuristic scoring model
 # Honesty labels for all three AI components (v3 Section 10 standard, v4
 # wording per build prompt Section 7).
 METHODS = {
