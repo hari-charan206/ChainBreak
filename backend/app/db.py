@@ -21,7 +21,7 @@ DB_PATH = Path(__file__).resolve().parents[1] / "chainbreak.db"
 
 _local = threading.local()
 
-
+#Database synchronize
 def get_conn() -> sqlite3.Connection:
     """One connection per thread; foreign keys ON; WAL for concurrent reads."""
     conn = getattr(_local, "conn", None)
