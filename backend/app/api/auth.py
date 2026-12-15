@@ -13,7 +13,7 @@ from app.security import create_token, hash_password, verify_password
 
 router = APIRouter(prefix="/api/auth", tags=["auth"])
 
-#from fastapi import APIRouter
+
 class AuthRequest(BaseModel):
     email: EmailStr
     password: str = Field(min_length=8, max_length=128)
