@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { Activity } from "lucide-react";
 import "lenis/dist/lenis.css";
 import { useLenisScroll } from "../hooks/useLenisScroll";
+import { GalaxyBackground } from "../components/Backgrounds/GalaxyBackground";
 import { Hero } from "../components/Briefing/Hero";
 import { ProblemSection } from "../components/Briefing/ProblemSection";
 import { HowItWorksScrollLinked } from "../components/Briefing/HowItWorksScrollLinked";
@@ -17,6 +18,10 @@ export default function Briefing() {
 
   return (
     <div className="min-h-screen bg-[#0B0E14] text-[#E8ECF4]">
+      <GalaxyBackground />
+
+      {/* Content rides above the fixed galaxy canvas */}
+      <div className="relative z-10">
       <nav className="fixed inset-x-0 top-0 z-40 flex items-center justify-between px-6 py-4 backdrop-blur-sm">
         <div className="flex items-center gap-2">
           <Activity size={18} className="text-[#00E5FF]" />
@@ -47,6 +52,7 @@ export default function Briefing() {
         probabilistic model (not trained); intervention ranking is a heuristic
         with locked weights — never presented as "learned".
       </footer>
+      </div>
     </div>
   );
 }

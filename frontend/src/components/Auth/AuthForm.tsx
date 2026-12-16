@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Activity } from "lucide-react";
+import { GalaxyBackground } from "../Backgrounds/GalaxyBackground";
 import { useAuth } from "../../hooks/useAuth";
 
 // Shared shell for the login/signup forms (Section 4.1 — deliberately
@@ -32,8 +33,9 @@ export function AuthForm({ mode }: Props) {
   };
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-[#0B0E14] px-4">
-      <div className="w-full max-w-sm">
+    <div className="relative flex min-h-screen items-center justify-center px-4">
+      <GalaxyBackground />
+      <div className="relative z-10 w-full max-w-sm">
         <div className="mb-6 flex items-center gap-2">
           <Activity size={20} className="text-[#00E5FF]" />
           <span className="text-lg font-bold tracking-wide text-[#E8ECF4]">ChainBreak</span>
